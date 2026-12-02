@@ -73,6 +73,29 @@
 			text-align: center;
 			padding: 6px 8px 8px;
 		}
+		.results-grid {
+			display: grid;
+			grid-template-columns: repeat(2, 1fr);
+			gap: 22px;
+		}
+		.result-fig {
+			border: 1px solid #e5e7eb;
+			border-radius: 10px;
+			overflow: hidden;
+			background: #fff;
+			box-shadow: 0 2px 10px rgba(0,0,0,.05);
+		}
+		.result-fig img { width: 100%; height: auto; display: block; background: #fff; }
+		.result-fig figcaption {
+			font-size: .82em;
+			color: #555;
+			line-height: 1.5;
+			padding: 12px 14px;
+			border-top: 1px solid #f0f0f0;
+		}
+		@media (max-width: 760px) {
+			.results-grid { grid-template-columns: 1fr; }
+		}
 		.teaching-list { list-style: none; margin: 0; padding: 0; }
 		.teaching-list li {
 			padding: 12px 0 12px 16px;
@@ -140,9 +163,9 @@
 
 					<div class="activity-card reverse">
 						<div class="activity-media">
-							<video src="video/v-shoot-3d.mp4" poster="img/Plant3D.jpg"
+							<video src="video/v-shoot-3d.mp4" poster="img/v-shoot-head.jpg"
 								autoplay muted loop playsinline controls></video>
-							<div class="media-caption">v&#8209;shoot: explicit 3D canopy architecture</div>
+							<div class="media-caption">Simulated total water head along the 3D plant over a day (0&#8211;12&#160;h)</div>
 						</div>
 						<div class="activity-text">
 							<h3>v&#8209;shoot: an explicit 3D plant hydraulic model</h3>
@@ -155,6 +178,25 @@
 						</div>
 					</div>
 
+				</section>
+
+
+				<!-- Selected Results -->
+				<header>
+					<h1 class="page__title" itemprop="headline">Selected Results</h1>
+				</header>
+
+				<section class="page__content" itemprop="text">
+					<div class="results-grid">
+						<figure class="result-fig">
+							<img src="img/results/flux-partition.jpg" alt="Diurnal partition of plant water fluxes">
+							<figcaption>Diurnal partition of water fluxes (root water uptake, root and shoot storage, and transpiration), showing how internal storage buffers transpiration demand through the day.</figcaption>
+						</figure>
+						<figure class="result-fig">
+							<img src="img/results/transpiration-root-storage.jpg" alt="Daily transpiration with and without root storage">
+							<figcaption>Daily transpiration over the study period with and without root storage, illustrating the contribution of internal water storage to sustained transpiration.</figcaption>
+						</figure>
+					</div>
 				</section>
 
 
