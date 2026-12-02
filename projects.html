@@ -11,6 +11,58 @@
 	<meta name="MobileOptimized" content="320">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="stylesheet" href="css/main.css">
+	<style>
+		.project-card {
+			display: flex;
+			gap: 22px;
+			align-items: flex-start;
+			padding: 22px 0;
+			border-bottom: 1px solid #ececec;
+		}
+		.project-card:last-child { border-bottom: 0; }
+		.project-thumb {
+			flex: 0 0 150px;
+			width: 150px;
+			height: 150px;
+			border-radius: 10px;
+			overflow: hidden;
+			background: #f3f4f6;
+			border: 1px solid #e5e7eb;
+		}
+		.project-thumb img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			display: block;
+		}
+		.project-thumb .ph {
+			width: 100%;
+			height: 100%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			text-align: center;
+			padding: 10px;
+			font-size: .72em;
+			color: #8a9099;
+			background: linear-gradient(135deg, #eef2f7 0%, #e3e9f1 100%);
+		}
+		.project-body { flex: 1 1 auto; min-width: 0; }
+		.project-body h3 {
+			margin: 0 0 8px;
+			font-size: 1.15em;
+			line-height: 1.3;
+			color: #222;
+		}
+		.project-body p { margin: 0 0 10px; color: #444; }
+		.project-body ul { margin: 0; padding-left: 20px; color: #444; }
+		.project-body ul li { margin-bottom: 6px; }
+		.project-advisor { font-size: .9em; color: #666; margin-bottom: 10px; }
+		@media (max-width: 700px) {
+			.project-card { flex-direction: column; gap: 14px; }
+			.project-thumb { width: 100%; flex-basis: auto; height: 190px; }
+		}
+	</style>
 	<script src="https://code.jquery.com/jquery-1.10.2.js"></script>
 	<script>
 		$(function () {
@@ -57,46 +109,79 @@
 				</header>
 				<section class="page__content" itemprop="text">
 
-                                       <p>
-						<b>Investigation of groundwater contamination in the villages surrounding UCIL, Kadapa (Project led by <a href="https://civil.iitm.ac.in/faculty/ligy/">Dr. Ligy Phillip </a>, <a href="https://civil.iitm.ac.in/faculty/bsm/">Dr. B.S. Murthy </a>, <a href="https://civil.iitm.ac.in/faculty/venkatraman/">Dr. Venkatraman Srinivasan </a> and members of Andhra Pradesh Pollution Control Board )</b>
-					
-					<ul>
-						<li>Performed an extensive survey of groundwater quality in different villages of Kadapa district surrounding Uranium Corporation of India Limited (UCIL) tailing pond.</li>
-						<li>Performed water quality analysis and produced a map of the entire region based on different water quality parameters.</li>
-					</ul> </p>  
+					<div class="project-card">
+						<div class="project-thumb">
+							<img src="img/projects/ucil-groundwater.jpg" alt="Groundwater quality map, Kadapa"
+								onerror="this.parentNode.innerHTML='&lt;div class=\'ph\'&gt;Figure coming soon&lt;/div&gt;'">
+						</div>
+						<div class="project-body">
+							<h3>Investigation of groundwater contamination in the villages surrounding UCIL, Kadapa</h3>
+							<p class="project-advisor">Project led by <a href="https://civil.iitm.ac.in/faculty/ligy/">Dr. Ligy Phillip</a>, <a href="https://civil.iitm.ac.in/faculty/bsm/">Dr. B.S. Murthy</a>, <a href="https://civil.iitm.ac.in/faculty/venkatraman/">Dr. Venkatraman Srinivasan</a> and members of the Andhra Pradesh Pollution Control Board</p>
+							<ul>
+								<li>Performed an extensive survey of groundwater quality in different villages of Kadapa district surrounding the Uranium Corporation of India Limited (UCIL) tailing pond.</li>
+								<li>Performed water quality analysis and produced a map of the entire region based on different water quality parameters.</li>
+							</ul>
+						</div>
+					</div>
 
-                                        <p>
-						<b>Estimating evapotranspiration using satellite imagery and ancillary                      ground data (Project advisor: <a href="https://civil.iitm.ac.in/faculty/nbalaji/">Dr. Balaji Narsimhan </a>)</b>
-					
-					<ul>
-						<li>Estimated spatial variation of evapotranspiration using SEBEL model. The study area was the Tatra Mountains, located on the borders between Poland and Slovakia. LANDSAT 8 (OLI/TIRS) imagery was used for model analysis.</li>
-						<li>Produced GIS maps for land surface temperature, surface reflectance, NDVI, leaf area index, soil-adjusted vegetative index, longwave radiation, sensible heat and soil heat flux, latent heat flux, and evapotranspiration from the study area.</li>
-					</ul> </p>
- 
-                                        <p>
-						<b>Optimal design of water distribution network using genetic algorithm (Project advisor: <a href="https://civil.iitm.ac.in/faculty/sudheer/">Dr. K.P. Sudheer)</a>)</b>
-					
-					<ul>
-						<li>Applied genetic algorithm technique for designing a water distribution                            network of multiple pipes having one standard outlet.</li>
-						<li>Quantified flux of water at each junction and the total amount of grey water at the outlet with the help of a MATLAB program utilizing genetic algorithm.</li>
-					</ul> </p>
+					<div class="project-card">
+						<div class="project-thumb">
+							<img src="img/projects/et-sebal.jpg" alt="Evapotranspiration map from SEBAL, Tatra Mountains"
+								onerror="this.parentNode.innerHTML='&lt;div class=\'ph\'&gt;Figure coming soon&lt;/div&gt;'">
+						</div>
+						<div class="project-body">
+							<h3>Estimating evapotranspiration using satellite imagery and ancillary ground data</h3>
+							<p class="project-advisor">Project advisor: <a href="https://civil.iitm.ac.in/faculty/nbalaji/">Dr. Balaji Narasimhan</a></p>
+							<ul>
+								<li>Estimated spatial variation of evapotranspiration using the SEBAL model. The study area was the Tatra Mountains, located on the border between Poland and Slovakia. LANDSAT 8 (OLI/TIRS) imagery was used for model analysis.</li>
+								<li>Produced GIS maps for land surface temperature, surface reflectance, NDVI, leaf area index, soil-adjusted vegetation index, longwave radiation, sensible and soil heat flux, latent heat flux, and evapotranspiration over the study area.</li>
+							</ul>
+						</div>
+					</div>
 
+					<div class="project-card">
+						<div class="project-thumb">
+							<img src="img/projects/wdn-ga.jpg" alt="Water distribution network design"
+								onerror="this.parentNode.innerHTML='&lt;div class=\'ph\'&gt;Figure coming soon&lt;/div&gt;'">
+						</div>
+						<div class="project-body">
+							<h3>Optimal design of water distribution network using genetic algorithm</h3>
+							<p class="project-advisor">Project advisor: <a href="https://civil.iitm.ac.in/faculty/sudheer/">Dr. K.P. Sudheer</a></p>
+							<ul>
+								<li>Applied a genetic algorithm technique to design a water distribution network of multiple pipes having one standard outlet.</li>
+								<li>Quantified the flux of water at each junction and the total amount of grey water at the outlet with the help of a MATLAB program utilizing a genetic algorithm.</li>
+							</ul>
+						</div>
+					</div>
 
-					<p>
-						<b>Modelling the effect of leaf water potential on stomatal conductance (Project advisor: <a href="https://civil.iitm.ac.in/faculty/venkatraman/">Dr. Venkatraman Srinivasan)</a></b>
-					
-					<ul>
-						<li>Investigated the impact of leaf water potential on stomatal conductance using experimental methods of estimating leaf water potential by pressure chamber and leaf psychrometer (PSY1).</li>
-						<li>Produced plots for diurnal variation of leaf water potential at different soil moisture and weather conditions.</li>
-					</ul> </p>
+					<div class="project-card">
+						<div class="project-thumb">
+							<img src="img/PSY1.jpg" alt="Leaf psychrometer (PSY1) measurement"
+								onerror="this.parentNode.innerHTML='&lt;div class=\'ph\'&gt;Figure coming soon&lt;/div&gt;'">
+						</div>
+						<div class="project-body">
+							<h3>Modelling the effect of leaf water potential on stomatal conductance</h3>
+							<p class="project-advisor">Project advisor: <a href="https://civil.iitm.ac.in/faculty/venkatraman/">Dr. Venkataraman Srinivasan</a></p>
+							<ul>
+								<li>Investigated the impact of leaf water potential on stomatal conductance using experimental methods of estimating leaf water potential by pressure chamber and leaf psychrometer (PSY1).</li>
+								<li>Produced plots for diurnal variation of leaf water potential at different soil moisture and weather conditions.</li>
+							</ul>
+						</div>
+					</div>
 
-                                       
-                                       <p>
-						<b>Flood inundation mapping for Adyar basin using HEC-RAS for 2005 and 2015 floods in Chennai (Project advisor: <a href="https://civil.iitm.ac.in/faculty/nbalaji/">Dr. Balaji Narsimhan)</a>)</b>
-					
-					<ul>
-						<li>Produced flood inundation map for the Adyar basin for the flood of 2005 and 2015 using HEC-RAS. We used LANDSAT                                             imagery for the production of maps using GIS.</li>
-					</ul> </p>
+					<div class="project-card">
+						<div class="project-thumb">
+							<img src="img/projects/flood-adyar.jpg" alt="Flood inundation map, Adyar basin, Chennai"
+								onerror="this.parentNode.innerHTML='&lt;div class=\'ph\'&gt;Figure coming soon&lt;/div&gt;'">
+						</div>
+						<div class="project-body">
+							<h3>Flood inundation mapping for the Adyar basin using HEC-RAS (2005 and 2015 Chennai floods)</h3>
+							<p class="project-advisor">Project advisor: <a href="https://civil.iitm.ac.in/faculty/nbalaji/">Dr. Balaji Narasimhan</a></p>
+							<ul>
+								<li>Produced flood inundation maps for the Adyar basin for the 2005 and 2015 floods using HEC-RAS, with LANDSAT imagery and GIS.</li>
+							</ul>
+						</div>
+					</div>
 
 				</section>
 			</div>
